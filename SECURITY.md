@@ -12,14 +12,6 @@
 
 **Do not open a public GitHub issue for security vulnerabilities.**
 
-Please report vulnerabilities by emailing **security@cognitum.one**. Include the following in your report:
-
-- A clear description of the vulnerability
-- Steps to reproduce the issue
-- Affected versions and components
-- Impact assessment (severity, potential for exploitation)
-- Any suggested fixes or mitigations, if available
-
 ## Response Timeline
 
 - **48 hours** -- Initial acknowledgment of your report
